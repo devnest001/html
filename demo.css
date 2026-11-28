@@ -1,0 +1,86 @@
+/* Element , id , class , Descendant, Child  */
+/* color , bg , border - dashed, dotted, groove , double */
+/* margin, padding, height , width  */
+/* text-align */
+
+/* Colors - name,  HEX Colors, RGB, RGBA, HSL
+css unit 
+absolute - fix unit px
+relative -  depends - % , em,
+width, height
+Background - background-image, linear-gradient(to right,), radial-gradient, conic-gradient
+Text Properties - text-align,
+---text-transform- uppercase, lowercase,capitalize
+-- text-decoration--line-through, none, underline
+-- letter-spacing
+Font Properties - 
+Width and Height
+Borders and Border Radius - solid , dotted, dashed , double , groove ,  
+Margin and Padding -
+Box Model
+Display Property
+Visibility and Opacity */
+
+
+h1{
+    /* color: violet; simple naming way  */
+    /* color: rgb(173, 15, 173); rgb color way  */
+    /* color: rgba(245, 40, 145, 0.8) */
+    /* color: #ffff00; hash way  to write color  */
+}
+
+#header{
+    background-color: black;
+}
+
+#nav{
+    color: white;
+}
+
+/* unit - 4 type , % , px, em , rem */
+.track{
+    /* font property */
+    font-size: 16px;
+    font-weight: 600;
+    /* font-weight: bold; */
+    /* font-family: sans-serif; */
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-style: italic;
+
+}
+
+.divv{
+    width: 35%;
+}
+.bold{
+    text-align: center;
+    text-transform: uppercase;
+    /* text-decoration: underline; */
+    /* text-decoration: none; */
+}
+
+.text-property{
+    text-transform: lowercase;
+}
+
+#side_bar{
+
+}
+
+.side-bar{
+    color: white;
+    background-image: url("https://media.istockphoto.com/id/2212652208/photo/close-up-of-hands-typing-on-a-laptop-with-glowing-programming-code-and-binary-graphics.jpg?s=612x612&w=0&k=20&c=aSA5i7HRmuor23SSYXWX4UE9vvdhtpC-rq5yGi9M5so=");
+}
+
+.hero{
+        background-image: url('/Exploring\ the\ World\ of\ Technology.png');
+}
+
+.ft{
+}
+
+
+
+
+
+
